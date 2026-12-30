@@ -1,3 +1,26 @@
+## proxsuite (jazzy) - 0.8.4-1
+
+The packages in the `proxsuite` repository were released into the `jazzy` distro by running `/nix/store/gmpz8b5jjqkx81j5827zziv0zxrax2ii-python3.14-bloom-0.14.4/bin/bloom-release -r jazzy -y proxsuite` on `Wed, 30 Dec 2026 19:19:44 -0000`
+
+The `proxsuite` package was released.
+
+Version of package(s) in repository `proxsuite`:
+
+- upstream repository: https://github.com/Simple-Robotics/proxsuite.git
+- release repository: https://github.com/ros2-gbp/proxsuite-release.git
+- rosdistro version: `0.8.3-1`
+- old version: `0.8.3-1`
+- new version: `0.8.4-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.25.1`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## proxsuite (humble) - 0.8.4-2
 
 The packages in the `proxsuite` repository were released into the `humble` distro by running `/nix/store/gmpz8b5jjqkx81j5827zziv0zxrax2ii-python3.14-bloom-0.14.4/bin/bloom-release -r humble -y proxsuite` on `Wed, 30 Dec 2026 18:44:59 -0000`
